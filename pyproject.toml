@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fornecedor-raio-x"
+version = "0.1.0"
+description = "Dossiê público de fornecedor a partir de bases abertas brasileiras, sem juízo de valor"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+fornecedor-raio-x = "fornecedor_raio_x.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
